@@ -1,0 +1,29 @@
+# 依赖
+node_modules/
+
+# 日志
+*.log
+npm-debug.log*
+
+# 运行时生成数据（账本、上传单证、链下存证记录）
+blockchain/data/
+backend/data/
+backend/uploads/
+
+# 密钥（含私钥，禁止入库）
+backend/keys/
+blockchain/keys/
+*.pem
+
+# 环境变量
+.env
+.env.*
+
+# 编辑器与系统文件
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 临时文件
+*.tmp
